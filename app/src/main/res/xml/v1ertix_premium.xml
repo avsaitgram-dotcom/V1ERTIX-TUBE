@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Preference app:key="v1_all" app:title="★ Включить всё" app:persistent="false" />
+    <Preference app:key="v1_ads" app:title="Пропускать всю рекламу в роликах" app:summary="Спонсоры, самореклама, просьбы подписаться" app:persistent="false" />
+    <SwitchPreferenceCompat app:key="sb_enabled_key" app:title="Пропуск спонсорских вставок (SponsorBlock)" app:defaultValue="true" />
+    <SwitchPreferenceCompat app:key="dearrow" app:title="Честные названия и превью (DeArrow)" app:defaultValue="false" />
+    <SwitchPreferenceCompat app:key="local_return_youtube_dislikes" app:title="Счётчик дизлайков" app:defaultValue="true" />
+    <SwitchPreferenceCompat app:key="long_press_fast_forward" app:title="Ускорение долгим нажатием" app:defaultValue="false" />
+    <SwitchPreferenceCompat app:key="player_swipe_controls" app:title="Громкость и яркость свайпом" app:defaultValue="true" />
+    <SwitchPreferenceCompat app:key="player_pinch_control" app:title="Масштаб видео щипком" app:defaultValue="true" />
+    <SwitchPreferenceCompat app:key="double_tap_seek" app:title="Перемотка двойным касанием" app:defaultValue="true" />
+    <SwitchPreferenceCompat app:key="auto_fullscreen" app:title="Автоматический полный экран" app:defaultValue="false" />
+</PreferenceScreen>

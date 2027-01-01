@@ -3,6 +3,12 @@
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
     <Preference
+        android:icon="@drawable/ic_info"
+        app:key="v1ertix"
+        app:summary="@string/v_summary"
+        app:title="@string/v_title" />
+
+    <Preference
         android:icon="@drawable/ic_settings"
         android:summary="@string/general_summary"
         app:key="general"

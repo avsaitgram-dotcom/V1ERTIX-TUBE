@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Preference app:key="v1_premium" app:title="★ V1ERTIX Premium" app:summary="Все возможности в одном месте, бесплатно" />
+    <PreferenceCategory app:title="@string/v_profile">
+        <Preference app:key="v1_card" app:layout="@layout/v1_profile_card" app:title="@string/v_profile" app:persistent="false" />
+        <EditTextPreference app:key="v1_name" app:title="@string/v_name" />
+        <EditTextPreference app:key="v1_channel" app:title="@string/v_channel" />
+        <SwitchPreferenceCompat app:key="v1_badge" app:title="@string/v_badge" app:defaultValue="true" app:summary="@string/v_badge_s" />
+        <SwitchPreferenceCompat app:key="v1_subs" app:title="@string/v_subs" app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="v1_likes" app:title="@string/v_likes" app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="v1_views" app:title="@string/v_views" app:defaultValue="true" />
+        <SwitchPreferenceCompat app:key="v1_fake" app:title="Визуальные цифры" app:summary="Свои числа вместо настоящих, только на этом телефоне" app:defaultValue="false" />
+        <EditTextPreference app:key="v1_fake_subs" app:title="Свои подписчики" />
+        <EditTextPreference app:key="v1_fake_likes" app:title="Свои лайки" />
+        <EditTextPreference app:key="v1_fake_views" app:title="Свои просмотры" />
+    </PreferenceCategory>
+    <PreferenceCategory app:title="@string/v_title">
+        <Preference app:key="v1_look" app:title="@string/v_look" app:summary="@string/v_look_s" />
+        <Preference app:key="v1_about" app:title="@string/v_about" />
+        <Preference app:key="v1_upd" app:title="@string/v_upd" app:summary="@string/v_upd_s" />
+    </PreferenceCategory>
+</PreferenceScreen>
