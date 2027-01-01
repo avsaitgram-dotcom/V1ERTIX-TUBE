@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">LibreTube</string>
+    <string name="app_name" translatable="false">V1ERTIX TUBE</string>
     <string name="startpage">Home</string>
     <string name="subscriptions">Subscriptions</string>
     <string name="library">Library</string>
@@ -576,4 +576,19 @@
     <string name="import_temp_playlist_summary">Do you want to create a new playlist named \'%1$s\'? The playlist will contain %2$d videos.</string>
     <string name="comment_verified">Verified</string>
     <string name="comment_pinned">Pinned</string>
+    <string name="v_title" translatable="false">V1ERTIX TUBE</string>
+    <string name="v_summary" translatable="false">Оформление, профиль, версия</string>
+    <string name="v_profile" translatable="false">Профиль</string>
+    <string name="v_look" translatable="false">Оформление и интерфейс</string>
+    <string name="v_look_s" translatable="false">Тема, цвет, значок, навигация</string>
+    <string name="v_name" translatable="false">Имя профиля</string>
+    <string name="v_channel" translatable="false">ID вашего канала (UC…)</string>
+    <string name="v_badge" translatable="false">Синяя галочка V1ERTIX</string>
+    <string name="v_badge_s" translatable="false">Личное украшение, не верификация YouTube</string>
+    <string name="v_subs" translatable="false">Показывать подписчиков</string>
+    <string name="v_likes" translatable="false">Показывать лайки</string>
+    <string name="v_views" translatable="false">Показывать просмотры</string>
+    <string name="v_about" translatable="false">Версия</string>
+    <string name="v_upd" translatable="false">Обновления</string>
+    <string name="v_upd_s" translatable="false">Автообновления V1ERTIX TUBE пока нет. Новые версии ставятся вручную.</string>
 </resources>
