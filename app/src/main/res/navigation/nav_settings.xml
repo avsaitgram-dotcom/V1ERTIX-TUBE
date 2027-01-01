@@ -20,6 +20,16 @@
         android:label="@string/general" />
 
     <fragment
+        android:id="@+id/v1ertixSettings"
+        android:name="com.github.libretube.ui.preferences.V1ertixSettings"
+        android:label="@string/v_title" />
+
+    <fragment
+        android:id="@+id/v1ertixPremium"
+        android:name="com.github.libretube.ui.preferences.V1ertixPremiumSettings"
+        android:label="V1ERTIX Premium" />
+
+    <fragment
         android:id="@+id/appearanceSettings"
         android:name="com.github.libretube.ui.preferences.AppearanceSettings"
         android:label="@string/appearance" />
@@ -109,4 +119,10 @@
         app:popExitAnim="@animator/nav_default_pop_exit_anim" />
 
 
+    <action
+        android:id="@+id/action_global_v1ertixSettings"
+        app:destination="@id/v1ertixSettings" />
+    <action
+        android:id="@+id/action_global_v1ertixPremium"
+        app:destination="@id/v1ertixPremium" />
 </navigation>
