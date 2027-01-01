@@ -1,7 +1,6 @@
 package com.github.libretube.ui.preferences
 
 import android.os.Bundle
-import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.findNavController
 import androidx.preference.Preference
 import com.github.libretube.BuildConfig
@@ -9,9 +8,6 @@ import com.github.libretube.R
 import com.github.libretube.helpers.PreferenceHelper
 import com.github.libretube.ui.base.BasePreferenceFragment
 import com.github.libretube.ui.dialogs.ErrorDialog
-import com.github.libretube.util.UpdateChecker
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.launch
 
 class MainSettings : BasePreferenceFragment() {
 
@@ -21,12 +17,9 @@ class MainSettings : BasePreferenceFragment() {
         val update = findPreference<Preference>("update")
         update?.summary = "v${BuildConfig.VERSION_NAME}"
 
-        // check app update manually
+        // LibreTube releases must not be offered as V1ERTIX TUBE updates
         update?.setOnPreferenceClickListener {
-            lifecycleScope.launch(Dispatchers.IO) {
-                UpdateChecker(requireContext()).checkUpdate(true)
-            }
-
+            findNavController().navigate(R.id.action_global_v1ertixSettings)
             true
         }
 
@@ -39,6 +32,7 @@ class MainSettings : BasePreferenceFragment() {
         }
         
         listOf(
+            "v1ertix" to R.id.action_global_v1ertixSettings,
             "general" to R.id.action_global_generalSettings,
             "account" to R.id.action_global_instanceSettings,
             "appearance" to R.id.action_global_appearanceSettings,
